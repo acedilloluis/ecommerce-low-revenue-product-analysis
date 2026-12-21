@@ -24,4 +24,7 @@ This analysis focused on fashion product categories as they repeatedly showed up
 
 ## Screenshots
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-20 115717" src="https://github.com/user-attachments/assets/66952109-dd80-4ff8-8b5e-bf9e2342d3b3" />
+<img width="1831" height="1025" alt="Screenshot 2026-12-20 223012" src="https://github.com/user-attachments/assets/fa9c7b30-9754-4902-bae2-38855fb63dd5" />
+
+- Power BI interactive dashboard comparing revenue of fashion product categories to top five product categories by revenue.
+
